@@ -1,0 +1,78 @@
+{
+  "study": "A First-Order View of Adversarial Transfer on MNIST",
+  "presentation_title": "Can One Trick Fool Three Networks?",
+  "revision": "balanced visuals and scientific explanations; study arrays unchanged",
+  "assistance": "This project was completed with assistance from OpenAI Codex.",
+  "files": {
+    "PROTOCOL.md": {
+      "sha256": "0309022bdaedbd3cef36550ddaf7938495ba8d18970cf96a78e9c7196e7b26db",
+      "bytes": 5265
+    },
+    "README.md": {
+      "sha256": "e044e9a3bc87ab1ec25a5aa84d07766515c549e40302dca8859b72ef0d14451b",
+      "bytes": 8068
+    },
+    "run_study.py": {
+      "sha256": "b34899f9708236c6fd6f9239ec2ebe08173aeb01656d0adaed8208d2d2741d2d",
+      "bytes": 12934
+    },
+    "models.py": {
+      "sha256": "93fe569ae3747d2044f57c80ce4651ce68ab2533d00c9b82ce3fd158303b2aae",
+      "bytes": 2087
+    },
+    "model.py": {
+      "sha256": "ee1382a800f8bafe88274437ecce9993d86054f3541bf80b3c05fe3bf5db337f",
+      "bytes": 896
+    },
+    "attacks.py": {
+      "sha256": "0bf053b8c8f19355f99c4e7900e3f618284f48bd5321f0b722f9a2d1610a5a97",
+      "bytes": 1627
+    },
+    "test_study.py": {
+      "sha256": "9ca8ef09ae82fa6437fc4ad87178ffede3ac53fc220a7e355ba1b4c6d07b58dd",
+      "bytes": 3023
+    },
+    "requirements.txt": {
+      "sha256": "764d1ddedfce19af72c023baa9feeef91306df1f69f2af4604bf1d92ef64ec29",
+      "bytes": 47
+    },
+    "prior_transfer_results.json": {
+      "sha256": "44f68c51c3d18cd099737c3da0a2955d04bf268c6c1ddc84997d89236ec5e05f",
+      "bytes": 18932
+    },
+    "AI_MRP_First_Order_Transfer.pdf": {
+      "sha256": "9a60cfc9b1e5a7d97e8c5198f74240522832ab34bbfe4570855f4f8bf5c363b3",
+      "bytes": 2636521
+    },
+    "checkpoints/mlp-6.pt": {
+      "sha256": "9d4fcfd673ed05693ea8c7ad7d4e01be0bd32e0bfc29755cd8b19570c4740278",
+      "bytes": 406345
+    },
+    "checkpoints/cnn-5.pt": {
+      "sha256": "71929266e56ebe925d9e5ca85b50de865ebfa4b3864b550671ad0828d1e3f1ba",
+      "bytes": 407793
+    },
+    "checkpoints/transformer-5.pt": {
+      "sha256": "e61a7921595ebee1a696427517d656ac3b1d511dcf62135e29bccbab2207b43f",
+      "bytes": 414567
+    },
+    "results/summary.json": {
+      "sha256": "cad4ca6047f9221cd27e9f6e7a84e3ad29c12e16c50735bc451fc73e4a5fd45c",
+      "bytes": 52230
+    },
+    "results/run_protocol.json": {
+      "sha256": "c1d7b4af988d1d44de80a1b81d300ab4e7f2e8f98f2e1e180ad2f8491ab07eb3",
+      "bytes": 1701
+    },
+    "results/per_image.npz": {
+      "sha256": "e188e5eb18cd8a1e451f0e433c8782b010339dc1d1bb9bc6bb20832aa9379737",
+      "bytes": 5304450
+    },
+    "presentation_data.json": {
+      "sha256": "76b33efe08037aa9858c636cca5cccce5aa46305de2d1072a31994227d0d6d35",
+      "bytes": 149626
+    }
+  },
+  "public_data_only": "MNIST-derived arrays, previously public model checkpoints; no school or employment records",
+  "delivery_target": "mrp/ in KStone1704/ai-hw-fall-2026-aa; Canvas submission is a separate record"
+}
