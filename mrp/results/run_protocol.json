@@ -1,0 +1,54 @@
+{
+  "started_utc": "2026-12-01T10:59:44.931797+00:00",
+  "client_date": "2026-12-01",
+  "epsilons": [
+    0.005,
+    0.01,
+    0.05,
+    0.15
+  ],
+  "noise_seed": 20261201,
+  "sign_tolerance": 1e-07,
+  "checkpoints": {
+    "mlp": {
+      "sha256": "9d4fcfd673ed05693ea8c7ad7d4e01be0bd32e0bfc29755cd8b19570c4740278",
+      "trial": 6,
+      "epoch": 8,
+      "parameters": 100975
+    },
+    "cnn": {
+      "sha256": "71929266e56ebe925d9e5ca85b50de865ebfa4b3864b550671ad0828d1e3f1ba",
+      "trial": 5,
+      "epoch": 5,
+      "parameters": 101129
+    },
+    "transformer": {
+      "sha256": "e61a7921595ebee1a696427517d656ac3b1d511dcf62135e29bccbab2207b43f",
+      "trial": 5,
+      "epoch": 8,
+      "parameters": 100970
+    }
+  },
+  "normalization": {
+    "mean": 0.13067043953945248,
+    "std": 0.30812228107625567
+  },
+  "source_sha256": {
+    "run_study.py": "b34899f9708236c6fd6f9239ec2ebe08173aeb01656d0adaed8208d2d2741d2d",
+    "models.py": "93fe569ae3747d2044f57c80ce4651ce68ab2533d00c9b82ce3fd158303b2aae",
+    "model.py": "ee1382a800f8bafe88274437ecce9993d86054f3541bf80b3c05fe3bf5db337f",
+    "PROTOCOL.md": "0309022bdaedbd3cef36550ddaf7938495ba8d18970cf96a78e9c7196e7b26db"
+  },
+  "prior_results_sha256": "44f68c51c3d18cd099737c3da0a2955d04bf268c6c1ddc84997d89236ec5e05f",
+  "environment": {
+    "python": "3.12.14",
+    "torch": "2.14.1",
+    "torchvision": "0.29.1",
+    "numpy": "2.3.5",
+    "device": "cpu",
+    "threads": 4
+  },
+  "new_analysis": "FGSM clipped directional-derivative diagnostics",
+  "prior_seen": "November15 test/MI-FGSM/random/background results already explored",
+  "attack_target_access": "none during generation; target gradients for offline diagnostics only"
+}
